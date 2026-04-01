@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="en"
+<head>
+    <meta charset="UTF-8">
+    <title>Booking App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Service Booking</h1>
+
+    <form id="bookingform">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <select id="service">
+            <option value="">Select Service</option>
+            <option value="Wash">Wash</option>
+            <option value="Detail">Detail</option>
+            <option value="Interior">Interior</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">Book</button>
+    </form>
+
+    <h2>Bookings</h2>
+    <ul id="bookinglist"></ul>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
